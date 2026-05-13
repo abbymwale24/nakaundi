@@ -1,0 +1,535 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>About Abby Mwale | Portfolio</title>
+  <meta name="description"
+    content="About Abby Mwale, Founder & CEO of Imeganative. Building AI-powered platforms for the next generation of digital commerce.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link
+    href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;1,400&family=DM+Sans:wght@300;400;500&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <style>
+    *,
+    *::before,
+    *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    :root {
+      --bg: #0d0d0d;
+      --surface: #161616;
+      --card: #1e1e1e;
+      --accent: #e8c97e;
+      --accent2: #7ec9e8;
+      --text: #f0ede6;
+      --muted: #888;
+      --radius: 12px;
+    }
+
+    body {
+      background: var(--bg);
+      color: var(--text);
+      font-family: 'DM Sans', sans-serif;
+      min-height: 100vh;
+    }
+
+    nav {
+      position: fixed;
+      top: 0;
+      left: 0;
+      right: 0;
+      z-index: 100;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 1.2rem 3rem;
+      background: rgba(13, 13, 13, 0.85);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+    }
+
+    .nav-logo {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .uni-logo {
+      width: 44px;
+      height: 44px;
+      border-radius: 50%;
+      overflow: hidden;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      border: 1px solid rgba(232, 201, 126, 0.3);
+    }
+
+    .uni-logo img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .nav-name {
+      font-family: 'Playfair Display', serif;
+      font-size: 1.1rem;
+      color: var(--accent);
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 0.4rem;
+    }
+
+    .nav-links a {
+      color: var(--muted);
+      text-decoration: none;
+      font-size: 0.88rem;
+      font-weight: 500;
+      padding: 0.45rem 1rem;
+      border-radius: 99px;
+      transition: all 0.2s;
+    }
+
+    .nav-links a:hover,
+    .nav-links a.active {
+      color: var(--accent);
+      background: rgba(232, 201, 126, 0.1);
+    }
+
+    .page-hero {
+      padding: 10rem 3rem 5rem;
+      max-width: 1100px;
+      margin: 0 auto;
+      animation: fadeUp 0.7s ease both;
+    }
+
+    .page-label {
+      font-size: 0.78rem;
+      letter-spacing: 3px;
+      text-transform: uppercase;
+      color: var(--accent2);
+      margin-bottom: 0.8rem;
+    }
+
+    h1 {
+      font-family: 'Playfair Display', serif;
+      font-size: clamp(2.4rem, 4vw, 3.4rem);
+      margin-bottom: 1rem;
+    }
+
+    h1 em {
+      font-style: italic;
+      color: var(--accent);
+    }
+
+    .page-desc {
+      color: var(--muted);
+      font-size: 1.05rem;
+      line-height: 1.8;
+      max-width: 560px;
+    }
+
+    .about-grid {
+      max-width: 1100px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 3rem;
+      padding: 2rem 3rem 4rem;
+    }
+
+    .about-card {
+      background: var(--card);
+      border-radius: var(--radius);
+      padding: 2.2rem;
+      border: 1px solid rgba(255, 255, 255, 0.06);
+      transition: border-color 0.25s;
+      animation: fadeUp 0.6s ease both;
+    }
+
+    .about-card:hover {
+      border-color: rgba(232, 201, 126, 0.2);
+    }
+
+    .card-icon {
+      font-size: 2rem;
+      margin-bottom: 1rem;
+      color: var(--accent);
+    }
+
+    .card-title {
+      font-family: 'Playfair Display', serif;
+      font-size: 1.3rem;
+      margin-bottom: 0.8rem;
+      color: var(--accent);
+    }
+
+    .card-body {
+      color: var(--muted);
+      font-size: 0.93rem;
+      line-height: 1.75;
+    }
+
+    /* TIMELINE */
+    .timeline-section {
+      max-width: 1100px;
+      margin: 0 auto;
+      padding: 2rem 3rem 5rem;
+    }
+
+    .section-label {
+      font-size: 0.78rem;
+      letter-spacing: 3px;
+      text-transform: uppercase;
+      color: var(--accent2);
+      margin-bottom: 0.5rem;
+    }
+
+    h2 {
+      font-family: 'Playfair Display', serif;
+      font-size: 2rem;
+      margin-bottom: 2.5rem;
+    }
+
+    .timeline {
+      position: relative;
+      padding-left: 2rem;
+    }
+
+    .timeline::before {
+      content: '';
+      position: absolute;
+      left: 0;
+      top: 4px;
+      bottom: 4px;
+      width: 2px;
+      background: linear-gradient(to bottom, var(--accent), var(--accent2));
+    }
+
+    .timeline-item {
+      position: relative;
+      padding-bottom: 2.5rem;
+      animation: fadeUp 0.6s ease both;
+    }
+
+    .timeline-item::before {
+      content: '';
+      position: absolute;
+      left: -2.45rem;
+      top: 5px;
+      width: 12px;
+      height: 12px;
+      border-radius: 50%;
+      background: var(--accent);
+      border: 2px solid var(--bg);
+    }
+
+    .tl-year {
+      font-size: 0.78rem;
+      color: var(--accent);
+      letter-spacing: 1px;
+      margin-bottom: 0.3rem;
+      font-weight: 500;
+    }
+
+    .tl-title {
+      font-family: 'Playfair Display', serif;
+      font-size: 1.1rem;
+      margin-bottom: 0.4rem;
+    }
+
+    .tl-desc {
+      color: var(--muted);
+      font-size: 0.9rem;
+      line-height: 1.65;
+    }
+
+    /* INTERESTS */
+    .interests-section {
+      max-width: 1100px;
+      margin: 0 auto;
+      padding: 2rem 3rem 6rem;
+    }
+
+    .interests-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 1rem;
+      margin-top: 1.5rem;
+    }
+
+    .interest-item {
+      background: var(--card);
+      border-radius: var(--radius);
+      padding: 1.5rem;
+      text-align: center;
+      border: 1px solid rgba(255, 255, 255, 0.06);
+      transition: all 0.25s;
+    }
+
+    .interest-item:hover {
+      transform: translateY(-4px);
+      border-color: rgba(126, 201, 232, 0.3);
+    }
+
+    .interest-icon {
+      font-size: 2rem;
+      margin-bottom: 0.6rem;
+      color: var(--accent2);
+    }
+
+    .interest-name {
+      font-size: 0.85rem;
+      color: var(--muted);
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 0.85rem 2rem;
+      border-radius: 99px;
+      font-family: 'DM Sans', sans-serif;
+      font-size: 0.9rem;
+      font-weight: 500;
+      cursor: pointer;
+      text-decoration: none;
+      transition: all 0.25s;
+      border: none;
+    }
+
+    .btn-primary {
+      background: var(--accent);
+      color: #0d0d0d;
+    }
+
+    .btn-primary:hover {
+      background: #f0d890;
+      transform: translateY(-2px);
+      box-shadow: 0 8px 24px rgba(232, 201, 126, 0.3);
+    }
+
+    footer {
+      text-align: center;
+      padding: 2rem;
+      color: var(--muted);
+      font-size: 0.82rem;
+      border-top: 1px solid rgba(255, 255, 255, 0.05);
+    }
+
+    @keyframes fadeUp {
+      from {
+        opacity: 0;
+        transform: translateY(24px);
+      }
+
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    .reveal {
+      opacity: 0;
+      transform: translateY(40px);
+      transition: all 1s cubic-bezier(0.2, 1, 0.3, 1);
+      will-change: transform, opacity;
+    }
+
+    .reveal-left {
+      opacity: 0;
+      transform: translateX(-50px);
+      transition: all 1s cubic-bezier(0.2, 1, 0.3, 1);
+      will-change: transform, opacity;
+    }
+
+    .reveal-right {
+      opacity: 0;
+      transform: translateX(50px);
+      transition: all 1s cubic-bezier(0.2, 1, 0.3, 1);
+      will-change: transform, opacity;
+    }
+
+    .reveal-scale {
+      opacity: 0;
+      transform: scale(0.9);
+      transition: all 1s cubic-bezier(0.2, 1, 0.3, 1);
+      will-change: transform, opacity;
+    }
+
+    .reveal.active,
+    .reveal-left.active,
+    .reveal-right.active,
+    .reveal-scale.active {
+      opacity: 1;
+      transform: translate(0) scale(1);
+    }
+
+    /* Staggered items */
+    .stagger-item {
+      opacity: 0;
+      transform: translateY(20px);
+      transition: all 0.6s cubic-bezier(0.2, 1, 0.3, 1);
+    }
+
+    .active .stagger-item {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    .active .stagger-item:nth-child(1) { transition-delay: 0.1s; }
+    .active .stagger-item:nth-child(2) { transition-delay: 0.2s; }
+    .active .stagger-item:nth-child(3) { transition-delay: 0.3s; }
+    .active .stagger-item:nth-child(4) { transition-delay: 0.4s; }
+
+    @media(max-width: 768px) {
+      nav {
+        padding: 1rem 1.5rem;
+      }
+
+      .page-hero,
+      .about-grid,
+      .timeline-section,
+      .interests-section {
+        padding-left: 1.5rem;
+        padding-right: 1.5rem;
+      }
+
+      .about-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .interests-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <nav>
+    <div class="nav-logo">
+      <div class="uni-logo">
+        <img src="logo.jpg" alt="University Logo">
+      </div>
+      <span class="nav-name">Abby Mwale</span>
+    </div>
+    <div class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="about.html" class="active">About</a>
+      <a href="contact.html">Contact</a>
+    </div>
+  </nav>
+
+  <div class="page-hero reveal-scale">
+    <p class="page-label">Visionary & Technologist</p>
+    <h1>Founder & CEO of <em>Imeganative</em></h1>
+    <p class="page-desc">
+      Building AI-powered digital platforms that help businesses automate, scale, and win.
+    </p>
+  </div>
+
+  <div class="about-grid reveal">
+    <div class="about-card stagger-item" style="grid-column: 1 / -1;">
+      <div class="card-icon"><i class="fa-solid fa-quote-left"></i></div>
+      <div class="card-title">My Story</div>
+      <div class="card-body" style="font-size: 1.1rem; line-height: 1.8;">
+        I'm Abby Mwale, a technologist and entrepreneur passionate about using artificial intelligence to solve real-world business problems. I founded <strong>Imeganative</strong> to build scalable digital platforms that empower businesses through automation and data intelligence.<br><br>
+        Before starting Imeganative, I studied Cyber Security at Kapasa Makasa University. I saw a gap in the market for truly intelligent, multi-vendor marketplace systems – and that's how <strong>FitFlow</strong> was born. I believe technology should work for people, not the other way around.
+      </div>
+    </div>
+
+    <div class="about-card stagger-item">
+      <div class="card-icon"><i class="fa-solid fa-bullseye"></i></div>
+      <div class="card-title">Mission & Vision</div>
+      <div class="card-body">
+        My mission is to democratize access to AI-powered commerce tools for businesses across Africa and beyond. I'm driven to turn complex problems into simple, elegant software that creates real economic opportunities.
+      </div>
+    </div>
+
+    <div class="about-card stagger-item">
+      <div class="card-icon"><i class="fa-solid fa-rocket"></i></div>
+      <div class="card-title">My Approach</div>
+      <div class="card-body">
+        <ul style="list-style: none; padding: 0;">
+          <li style="margin-bottom: 1rem;"><i class="fa-solid fa-check" style="color: var(--accent);"></i> <strong>Product-first mindset</strong> – prioritizing long-term scalability.</li>
+          <li style="margin-bottom: 1rem;"><i class="fa-solid fa-users" style="color: var(--accent);"></i> <strong>Collaborative leadership</strong> – clear roles and teamwork.</li>
+          <li><i class="fa-solid fa-lightbulb" style="color: var(--accent);"></i> <strong>Continuous innovation</strong> – staying at the forefront of AI and cloud tech.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <div class="timeline-section reveal-left">
+    <p class="section-label">Milestones</p>
+    <h2>Key Achievements</h2>
+    <div class="timeline">
+      <div class="timeline-item stagger-item">
+        <div class="tl-year">2026</div>
+        <div class="tl-title">Launching FitFlow</div>
+        <div class="tl-desc">Developing an AI-driven multi-vendor marketplace platform designed for the modern African economy.</div>
+      </div>
+      <div class="timeline-item stagger-item">
+        <div class="tl-year">2025</div>
+        <div class="tl-title">Founded Imeganative</div>
+        <div class="tl-desc">Established the vision for a next-generation tech firm focused on automation and intelligence.</div>
+      </div>
+      <div class="timeline-item stagger-item">
+        <div class="tl-year">2024</div>
+        <div class="tl-title">Cyber Security Research</div>
+        <div class="tl-desc">Focused on protecting digital assets and building secure architectures for scalable platforms.</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="interests-section reveal-right">
+    <p class="section-label">Beyond the Office</p>
+    <h2>Human Perspective</h2>
+    <div class="interests-grid" style="grid-template-columns: 1fr;">
+      <div class="about-card stagger-item" style="text-align: left;">
+        <p class="card-body">
+          When I'm not coding or strategizing, I'm deeply curious about how emerging technologies can solve local challenges. I believe the next wave of innovation will come from founders who combine global tech with local insight.
+        </p>
+      </div>
+    </div>
+    <br><br>
+    <div style="text-align: center;" class="reveal-scale">
+      <h3 style="font-family: 'Playfair Display', serif; font-size: 1.8rem; margin-bottom: 1.5rem;">Let's build something great together.</h3>
+      <a href="contact.html" class="btn btn-primary stagger-item">Let's Collaborate →</a>
+    </div>
+  </div>
+
+  <footer>
+    <p>© 2026 Abby Mwale · Built with passion for Lab Task Session 2</p>
+  </footer>
+
+  <script>
+    const observerOptions = {
+      threshold: 0.15
+    };
+
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('active');
+        }
+      });
+    }, observerOptions);
+
+    document.querySelectorAll('[class*="reveal"]').forEach(el => {
+      observer.observe(el);
+    });
+  </script>
+</body>
+
+</html>
