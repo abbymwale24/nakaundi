@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cyber Security Skills | Nakaundi Natasha</title>
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,700;1,400&family=Fira+Code:wght@400;500&display=swap" rel="stylesheet">
+    
+    <!-- Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    
+    <!-- Libraries -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        .cyber-bg {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: black;
+            z-index: -1;
+            opacity: 0.15;
+        }
+        canvas { display: block; }
+        .cyber-terminal {
+            font-family: 'Fira Code', monospace;
+            background: rgba(0, 0, 0, 0.8);
+            border: 1px solid var(--accent-purple);
+            padding: 2rem;
+            border-radius: 10px;
+            color: #0f0;
+            margin-top: 2rem;
+            box-shadow: 0 0 20px rgba(138, 43, 226, 0.3);
+        }
+    </style>
+</head>
+<body>
+    <div class="cursor"></div>
+    <div class="cursor-dot"></div>
+    <div class="cyber-bg"><canvas id="matrix"></canvas></div>
+
+    <nav class="scrolled">
+        <a href="index.html" class="logo"><img src="logo.jpg" alt="Nakaundi Natasha Logo"></a>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="portfolio.html">Modeling</a></li>
+            <li><a href="skills.html" class="active">Cyber Security</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+        <div class="hamburger">
+            <div class="line1"></div>
+            <div class="line2"></div>
+            <div class="line3"></div>
+        </div>
+    </nav>
+
+    <!-- Skills Hero -->
+    <section class="skills-hero" style="padding-top: 150px;">
+        <h2 class="section-title" data-aos="fade-down">Technical <span>Fortress</span></h2>
+        <div class="contact-container">
+            <div class="skills-content" data-aos="fade-right">
+                <p>As a 4th-year Cyber Security student at KMU, I focus on the defensive and offensive aspects of digital infrastructure. My academic journey has equipped me with the tools to identify vulnerabilities and implement robust security measures.</p>
+                
+                <div class="cyber-terminal">
+                    <p>> initializing security_audit.exe...</p>
+                    <p>> scanning network_infrastructure...</p>
+                    <p>> status: SECURE</p>
+                    <p>> user: Nakaundi_Natasha</p>
+                </div>
+            </div>
+            <div class="skills-bars" data-aos="fade-left">
+                <!-- Progress Bars -->
+                <div class="skill-bar">
+                    <div class="skill-info"><span>Network Security</span><span>85%</span></div>
+                    <div class="progress-line"><span style="width: 85%;"></span></div>
+                </div>
+                <div class="skill-bar">
+                    <div class="skill-info"><span>Ethical Hacking</span><span>80%</span></div>
+                    <div class="progress-line"><span style="width: 80%;"></span></div>
+                </div>
+                <div class="skill-bar">
+                    <div class="skill-info"><span>Digital Forensics</span><span>75%</span></div>
+                    <div class="progress-line"><span style="width: 75%;"></span></div>
+                </div>
+                <div class="skill-bar">
+                    <div class="skill-info"><span>Linux / Bash</span><span>90%</span></div>
+                    <div class="progress-line"><span style="width: 90%;"></span></div>
+                </div>
+                <div class="skill-bar">
+                    <div class="skill-info"><span>Python Basics</span><span>70%</span></div>
+                    <div class="progress-line"><span style="width: 70%;"></span></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Interests -->
+    <section class="interests">
+        <h2 class="section-title" data-aos="fade-up">Cyber <span>Interests</span></h2>
+        <div class="gallery-grid">
+            <div class="glass-card" data-aos="flip-left">
+                <i class="fas fa-female fa-3x" style="color: var(--accent-purple); margin-bottom: 1rem;"></i>
+                <h3>Women in Tech</h3>
+                <p>Advocating for gender diversity in cybersecurity and STEM fields.</p>
+            </div>
+            <div class="glass-card" data-aos="flip-left" data-aos-delay="100">
+                <i class="fas fa-bullhorn fa-3x" style="color: var(--accent-purple); margin-bottom: 1rem;"></i>
+                <h3>Cyber Awareness</h3>
+                <p>Running campaigns to educate the public on digital safety and privacy.</p>
+            </div>
+            <div class="glass-card" data-aos="flip-left" data-aos-delay="200">
+                <i class="fas fa-brain fa-3x" style="color: var(--accent-purple); margin-bottom: 1rem;"></i>
+                <h3>AI & Security</h3>
+                <p>Exploring the future of artificial intelligence in threat detection.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects / Certs -->
+    <section class="projects">
+        <h2 class="section-title" data-aos="fade-up">Certifications & <span>Projects</span></h2>
+        <div class="stats-grid">
+            <div class="glass-card" data-aos="zoom-in">
+                <h3>KMU Lab Project</h3>
+                <p>Simulated a full-scale network breach and recovery plan.</p>
+            </div>
+            <div class="glass-card" data-aos="zoom-in" data-aos-delay="100">
+                <h3>Cyber Awareness Workshop</h3>
+                <p>Led a workshop for 100+ students on password security.</p>
+            </div>
+            <div class="glass-card" data-aos="zoom-in" data-aos-delay="200">
+                <h3>Digital Privacy Study</h3>
+                <p>Research paper on privacy implications of social media in Zambia.</p>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="social-icons">
+            <a href="#"><i class="fab fa-instagram"></i></a>
+            <a href="#"><i class="fab fa-facebook"></i></a>
+            <a href="#"><i class="fab fa-tiktok"></i></a>
+            <a href="#"><i class="fab fa-linkedin"></i></a>
+        </div>
+        <p>&copy; 2026 Nakaundi Natasha. Empowering women in tech and fashion.</p>
+    </footer>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="js/script.js"></script>
+    <script>
+        AOS.init({ duration: 1000, once: true });
+
+        // Matrix Animation
+        const canvas = document.getElementById('matrix');
+        const ctx = canvas.getContext('2d');
+
+        canvas.height = window.innerHeight;
+        canvas.width = window.innerWidth;
+
+        const characters = 'ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789@#$%^&*()*&^%';
+        const fontSize = 16;
+        const columns = canvas.width / fontSize;
+
+        const drops = [];
+        for (let x = 0; x < columns; x++) drops[x] = 1;
+
+        function draw() {
+            ctx.fillStyle = 'rgba(0, 0, 0, 0.05)';
+            ctx.fillRect(0, 0, canvas.width, canvas.height);
+
+            ctx.fillStyle = '#8a2be2'; // Purple Matrix
+            ctx.font = fontSize + 'px arial';
+
+            for (let i = 0; i < drops.length; i++) {
+                const text = characters.charAt(Math.floor(Math.random() * characters.length));
+                ctx.fillText(text, i * fontSize, drops[i] * fontSize);
+
+                if (drops[i] * fontSize > canvas.height && Math.random() > 0.975) drops[i] = 0;
+                drops[i]++;
+            }
+        }
+        setInterval(draw, 33);
+    </script>
+</body>
+</html>
